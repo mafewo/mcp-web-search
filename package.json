@@ -1,0 +1,19 @@
+{
+  "name": "mcp-web-search",
+  "version": "1.0.0",
+  "description": "MCP server for web searching using Puppeteer-extra and Stealth plugin.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
